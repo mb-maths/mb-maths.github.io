@@ -10,12 +10,13 @@ ACCENT = '#1F6B4F'
 
 TITLES = ['Calcul littéral et équations', 'Ensembles de nombres, puissances et racines carrées', 'Repérage dans le plan',
           'Intervalles, valeur absolue et inéquations', 'Notion de fonction', 'Information chiffrée : proportions et évolutions',
-          'Vecteurs II : colinéarité et déterminant', 'Arithmétique', 'Fonctions affines',
-          'Statistiques I : indicateurs de position et de dispersion', 'Variations et extrémums d’une fonction', 'Fonctions de référence',
-          'Signe d’une fonction, équations et inéquations produit-quotient', 'Droites du plan', 'Statistiques II : séries regroupées en classes',
-          'Croisement de deux variables qualitatives', 'Probabilités et probabilités conditionnelles', 'Optimisation, géométrie dans l’espace et synthèse']
+          'Vecteurs', 'Arithmétique', 'Fonctions affines',
+          'Statistiques', 'Variations et extrémums d’une fonction', 'Fonctions de référence',
+          'Signe d’une fonction, équations et inéquations produit-quotient', 'Droites du plan',
+          'Probabilités']
 N, F, G, S = 'Nombres et calculs', 'Fonctions', 'Géométrie', 'Statistiques et probabilités'
-THEMES = [N, N, G, N, F, N, G, N, F, S, F, F, F, G, S, S, S, G]
+THEMES = [N, N, G, N, F, N, G, N, F, S, F, F, F, G, S]
+NB = len(TITLES)
 READY = 5      # chapitres en ligne
 CURRENT = 5    # chapitre en cours
 
@@ -156,7 +157,7 @@ def home():
     index = [dict(t=f'Chapitre {n} · {TITLES[n - 1]}', s='Seconde · ' + THEMES[n - 1], u=chap_url(n),
                   k=' '.join(d['title'] for d in DATA[n]['cours'] + DATA[n]['exos'] + DATA[n]['plus']) + ' ' + DATA[n]['intro'])
              for n in range(1, READY + 1)]
-    index += [dict(t='Seconde · tous les chapitres', s='18 chapitres', u='seconde.html', k=' '.join(TITLES))]
+    index += [dict(t='Seconde · tous les chapitres', s=f'{NB} chapitres', u='seconde.html', k=' '.join(TITLES))]
     index += [dict(t=t, s='Glossaire', u='outils.html#glossaire', k=d) for t, d in GLOSSARY]
     index += [dict(t='Calculatrice', s='Boîte à outils', u='outils.html#calculatrice', k='NumWorks Casio tableau de valeurs courbe statistiques'),
               dict(t='Les bases du collège', s='Boîte à outils', u='outils.html#bases', k='fractions priorités puissances développer factoriser équations proportionnalité'),
@@ -202,7 +203,7 @@ def home():
 <section class="section">
 <h2 class="kicker">Choisis ta classe</h2>
 <div class="levels">
-<a class="level" href="seconde.html"><div class="level-top"><span>2nde 4 · 2nde 9</span>{ICON_ARROW}</div><div><span class="level-name">Seconde</span><span class="level-sub">18 chapitres</span></div></a>
+<a class="level" href="seconde.html"><div class="level-top"><span>2nde 4 · 2nde 9</span>{ICON_ARROW}</div><div><span class="level-name">Seconde</span><span class="level-sub">{NB} chapitres</span></div></a>
 <div class="level soon"><div class="level-top"><span>Tle STMG</span><span class="badge" style="color:#6B6B72;background:#EAE9E4">Bientôt</span></div><div><span class="level-name">Terminale STMG</span><span class="level-sub">Page en préparation</span></div></div>
 <div class="level soon"><div class="level-top"><span>SNT</span><span class="badge" style="color:#6B6B72;background:#EAE9E4">Bientôt</span></div><div><span class="level-name">SNT</span><span class="level-sub">Page en préparation</span></div></div>
 </div>
@@ -241,7 +242,7 @@ def seconde():
 <section class="hero">
 <p class="crumbs"><a href="index.html">Accueil</a> / <span>Seconde</span></p>
 <h1 class="h1">Seconde</h1>
-<p class="lead">2nde 4 · 2nde 9 : les 18 chapitres de l’année, dans l’ordre. Choisis ton chapitre pour retrouver le cours, les exercices et les corrigés.</p>
+<p class="lead">2nde 4 · 2nde 9 : les {NB} chapitres de l’année, dans l’ordre. Choisis ton chapitre pour retrouver le cours, les exercices et les corrigés.</p>
 </section>
 <div class="chips" role="group" aria-label="Filtrer par thème">
 {chips}
@@ -250,7 +251,7 @@ def seconde():
 {chr(10).join(cards)}
 </div>
 '''
-    write('seconde.html', page('Seconde', 'Les 18 chapitres de Seconde : cours, exercices et corrigés en PDF.', 'seconde', body))
+    write('seconde.html', page('Seconde', f'Les {NB} chapitres de Seconde : cours, exercices et corrigés en PDF.', 'seconde', body))
 
 
 def doc_row(d, kind):
