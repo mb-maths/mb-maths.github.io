@@ -16,8 +16,8 @@ TITLES = ['Calcul littéral et équations', 'Ensembles de nombres, puissances et
           'Croisement de deux variables qualitatives', 'Probabilités et probabilités conditionnelles', 'Optimisation, géométrie dans l’espace et synthèse']
 N, F, G, S = 'Nombres et calculs', 'Fonctions', 'Géométrie', 'Statistiques et probabilités'
 THEMES = [N, N, G, N, F, N, G, N, F, S, F, F, F, G, S, S, S, G]
-READY = 4      # chapitres en ligne
-CURRENT = 4    # chapitre en cours
+READY = 5      # chapitres en ligne
+CURRENT = 5    # chapitre en cours
 
 
 def view(i): return f'https://drive.google.com/file/d/{i}/view'
@@ -47,6 +47,10 @@ DATA = {
             exos=[doc('Feuille d’exercices', 'PDF · avec corrigé', '1-amTe3OirnyCRD2k9Sfkd0zEEE-4c7fv', '1GjFElDCYsblEQ6NmoMkuaY5PtRYMfjLx'),
                   doc('Préparation à l’évaluation', 'PDF · avec corrigé', '1hNlsqDyOOvfQvaOX_E849r5Vsz5Y-b8i', '10GMs3BWfmm2LpD-DwdmGQ3xRsMh5VovV')],
             plus=[doc('Objectif 1re spé', 'En autonomie, pour préparer la spécialité maths.', '1APMzEcgTUEiSEnDFc1Cy929vZBc1OyC2', tag='Livret')]),
+    5: dict(intro='Image et antécédents, ensemble de définition, courbe représentative, lectures graphiques et résolutions graphiques d’équations et d’inéquations.',
+            cours=[doc('Cours complet', 'PDF', '1RG3eFnMbdMXTiLYEUQOJ-_VWHBY0fUMB'), doc('Activité d’introduction : le vol du drone', 'PDF · avec GeoGebra', '1zX9RWPFRMC9n5CCUOReYKBK787NJj9aA')],
+            exos=[doc('Feuille d’exercices', 'PDF · niveaux Consolider, S’entraîner, Approfondir', '12efqR-q4JT8g5rWwCt598qUs7bsR67y8')],
+            plus=[]),
 }
 
 QUIZ = {
@@ -74,6 +78,12 @@ QUIZ = {
         ['Les solutions de −2x > 6 sont les réels x tels que :', ['x > −3', 'x < 3', 'x > 3', 'x < −3'], 3],
         ['[−1 ; 4] ∩ [2 ; 6] est égal à :', ['[−1 ; 6]', '[2 ; 4]', '[2 ; 6]', '∅'], 1],
         ['La distance entre −2 et 5 est :', ['3', '−7', '7', '10'], 2]],
+    5: [['f(x) = x² − 3. L’image de −2 par f est :', ['−7', '1', '7', '−1'], 1],
+        ['f(x) = −2x + 5. L’antécédent de 11 par f est :', ['−3', '3', '−17', '8'], 0],
+        ['Par une fonction, un nombre de l’ensemble de définition a :', ['zéro ou une image', 'une seule image', 'deux images', 'autant d’images qu’on veut'], 1],
+        ['L’ensemble de définition de f(x) = 1 / (x − 4) est :', ['ℝ', '[4 ; +∞[', 'ℝ privé de 4', ']4 ; +∞['], 2],
+        ['f(x) = x² − 2x. Le point A(3 ; 3) appartient-il à la courbe de f ?', ['Oui, car f(3) = 3', 'Non, car f(3) = 9', 'Non, car f(3) = −3', 'On ne peut pas savoir'], 0],
+        ['Pour résoudre graphiquement f(x) = 2, on lit :', ['l’ordonnée du point d’abscisse 2', 'les abscisses des points de la courbe d’ordonnée 2', 'le point où la courbe coupe l’axe des abscisses', 'l’image de 2'], 1]],
 }
 
 GLOSSARY = [
