@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boîte à outils · MBMaths</title>
+<meta name="description" content="Bases du collège, glossaire, calculatrice et spé maths en 1re.">
+<meta name="theme-color" content="#1F6B4F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="logo" href="index.html" aria-label="MBMaths, accueil"><span class="logo-pi" aria-hidden="true">π</span><span class="logo-name">MBMaths</span></a>
+<nav class="nav" aria-label="Menu principal">
+<a href="seconde.html">Seconde</a>
+<a href="outils.html" aria-current="page">Boîte à outils</a>
+</nav>
+</header>
+<main>
+
+<section class="hero">
+<p class="crumbs"><a href="index.html">Accueil</a> / <span>Boîte à outils</span></p>
+<h1 class="h1">Boîte à outils</h1>
+<p class="lead">Tout ce qui sert dans tous les chapitres : revoir les bases, comprendre un mot, utiliser sa calculatrice, préparer la 1re.</p>
+</section>
+<div class="tabs" role="tablist">
+<button type="button" role="tab" id="tab-bases" aria-controls="bases" aria-selected="true">Les bases du collège</button>
+<button type="button" role="tab" id="tab-glossaire" aria-controls="glossaire" aria-selected="false">Glossaire</button>
+<button type="button" role="tab" id="tab-calculatrice" aria-controls="calculatrice" aria-selected="false">Calculatrice</button>
+<button type="button" role="tab" id="tab-spe" aria-controls="spe" aria-selected="false">Spé maths en 1re</button>
+</div>
+<div class="panel" id="bases" role="tabpanel" aria-labelledby="tab-bases">
+<p class="lead" style="font-size:16px;margin-bottom:16px">Les notions du collège dont on se sert tout le temps en Seconde.</p>
+<div class="grid">
+<div class="base"><b>Fractions</b><small>Fiche et exercices bientôt en ligne</small></div>
+<div class="base"><b>Priorités opératoires</b><small>Fiche et exercices bientôt en ligne</small></div>
+<div class="base"><b>Puissances</b><small>Fiche et exercices bientôt en ligne</small></div>
+<div class="base"><b>Développer et factoriser</b><small>Fiche et exercices bientôt en ligne</small></div>
+<div class="base"><b>Équations simples</b><small>Fiche et exercices bientôt en ligne</small></div>
+<div class="base"><b>Proportionnalité</b><small>Fiche et exercices bientôt en ligne</small></div>
+</div>
+</div>
+<div class="panel" id="glossaire" role="tabpanel" aria-labelledby="tab-glossaire" hidden>
+<label class="gloss-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5F5F66" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="flex:none"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="sr">Chercher un mot</span><input id="glossaire-recherche" type="search" placeholder="Chercher un mot : antécédent, médiane…" autocomplete="off"></label>
+<dl style="margin:8px 0 0">
+<div class="word"><dt>Image</dt><dd>Le nombre f(x) associé à x par la fonction f.</dd></div>
+<div class="word"><dt>Antécédent</dt><dd>Un nombre x tel que f(x) est égal à la valeur donnée. Un nombre peut avoir plusieurs antécédents, ou aucun.</dd></div>
+<div class="word"><dt>Coefficient directeur</dt><dd>Le nombre m dans y = mx + p. Il donne la pente de la droite.</dd></div>
+<div class="word"><dt>Ordonnée à l’origine</dt><dd>Le nombre p dans y = mx + p : la droite coupe l’axe des ordonnées au point (0 ; p).</dd></div>
+<div class="word"><dt>Intervalle</dt><dd>L’ensemble des nombres réels compris entre deux bornes, par exemple [2 ; 5[.</dd></div>
+<div class="word"><dt>Vecteurs colinéaires</dt><dd>Deux vecteurs de même direction. u(x ; y) et v(x′ ; y′) sont colinéaires si xy′ − x′y = 0.</dd></div>
+<div class="word"><dt>Médiane</dt><dd>La valeur qui partage une série ordonnée en deux groupes de même effectif.</dd></div>
+<div class="word"><dt>Fréquence</dt><dd>L’effectif d’une valeur divisé par l’effectif total.</dd></div>
+</dl>
+<p id="glossaire-vide" style="color:var(--muted)" hidden>Aucun mot trouvé. Demande-le en classe, on l’ajoutera !</p>
+</div>
+<div class="panel" id="calculatrice" role="tabpanel" aria-labelledby="tab-calculatrice" hidden>
+<div class="calcs">
+<div class="calc"><h3>NumWorks</h3><div><b>Tableau de valeurs</b><span>Application Fonctions → saisir f(x) → onglet Tableau.</span></div><div><b>Tracer une courbe</b><span>Application Fonctions → saisir f(x) → onglet Graphique.</span></div><div><b>Statistiques</b><span>Application Statistiques → saisir valeurs et effectifs → onglet Stats.</span></div></div>
+<div class="calc"><h3>Casio Graph 90+E</h3><div><b>Tableau de valeurs</b><span>MENU → Table → saisir Y1 → F6 (TABLE).</span></div><div><b>Tracer une courbe</b><span>MENU → Graphe → saisir Y1 → F6 (DRAW).</span></div><div><b>Statistiques</b><span>MENU → Statistique → listes → F2 (CALC) → F1 (1-VAR).</span></div></div>
+</div>
+</div>
+<div class="panel" id="spe" role="tabpanel" aria-labelledby="tab-spe" hidden>
+<div class="spe">
+<div><h2 class="h2" style="font-size:34px">La spécialité maths en 1re</h2>
+<p style="margin:0;color:#3A3A40">4 heures par semaine. On y prolonge le travail de Seconde, avec davantage de calcul et de démonstrations. Au programme :</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">Second degré</span> <span class="pill">Suites</span> <span class="pill">Dérivation</span> <span class="pill">Fonction exponentielle</span> <span class="pill">Trigonométrie</span> <span class="pill">Produit scalaire</span> <span class="pill">Probabilités conditionnelles</span> <span class="pill">Variables aléatoires</span></div></div>
+<div class="box"><span class="kicker" style="color:var(--accent);font-size:13px;font-weight:600">Pour bien s’y préparer</span>
+<span>• Être à l’aise avec le calcul littéral et les fractions.</span>
+<span>• Bien maîtriser les fonctions (lecture graphique, variations).</span>
+<span>• Travailler le livret « Objectif 1re spé » en autonomie.</span>
+<span>• En parler en classe : on peut faire le point ensemble.</span></div>
+</div>
+</div>
+
+</main>
+<footer class="foot"><span>MBMaths · M. Beaubois</span><span>Lycée Marc Bloch, Sérignan</span></footer>
+</div>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
