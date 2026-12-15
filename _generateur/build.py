@@ -50,7 +50,8 @@ DATA = {
             plus=[doc('Objectif 1re spé', 'En autonomie, pour préparer la spécialité maths.', '1APMzEcgTUEiSEnDFc1Cy929vZBc1OyC2', tag='Livret')]),
     5: dict(intro='Image et antécédents, ensemble de définition, courbe représentative, lectures graphiques et résolutions graphiques d’équations et d’inéquations.',
             cours=[doc('Cours complet', 'PDF', '1RG3eFnMbdMXTiLYEUQOJ-_VWHBY0fUMB'), doc('Activité d’introduction : le vol du drone', 'PDF · avec GeoGebra', '1zX9RWPFRMC9n5CCUOReYKBK787NJj9aA')],
-            exos=[doc('Feuille d’exercices', 'PDF · niveaux Consolider, S’entraîner, Approfondir', '12efqR-q4JT8g5rWwCt598qUs7bsR67y8')],
+            exos=[doc('Feuille d’exercices', 'PDF · niveaux Consolider, S’entraîner, Approfondir', '12efqR-q4JT8g5rWwCt598qUs7bsR67y8'),
+                  doc('S’entraîner pour le contrôle', 'PDF · mêmes compétences que le contrôle, corrigé détaillé inclus', '1vCN39CuHwuwcWMbgSn-zHlhPVfJPYzqg')],
             plus=[]),
 }
 
